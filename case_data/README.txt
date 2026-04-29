@@ -1,0 +1,1 @@
+Place DICOM files (.dcm), lab reports, radiology text, symptom timeline, and medication list here before running Codex.
