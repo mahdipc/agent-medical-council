@@ -1,5 +1,5 @@
 [agents]
-max_threads = 6
+max_threads = 14
 max_depth = 1
 
 [sandbox_workspace_write]
